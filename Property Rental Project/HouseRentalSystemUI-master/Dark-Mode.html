@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button class="darkmode">Dark-Mode</button>
+    <script>
+        let button = document.querySelector('.darkmode')
+        console.log(button);
+        function Add_darkmode(){
+            if(document.body.style.backgroundColor==''){
+                document.body.style.backgroundColor='black'
+                button.innerHTML="Ligth-Mode"
+            }else{
+                document.body.style.backgroundColor=''
+                button.innerHTML="Dark-Mode"
+            }
+        }
+        button.addEventListener('click',Add_darkmode)
+    </script>
+</body>
+</html>
